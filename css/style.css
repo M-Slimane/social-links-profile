@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body{
+    background-color: hsl(0, 0%, 8%);
+    font-family: "Inter", sans-serif;
+}
+
+.container{
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 24px 16px
+}
+
+.content{
+    background-color: hsl(0, 0%, 12%);
+    width: 100%;
+    max-width: 380px;
+    padding: 40px 30px;
+    height: auto;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.img img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 30px;
+}
+
+.information h1{
+    color: hsl(0, 0%, 100%);
+    margin-bottom: 15px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.information p.country{
+    font-size: 14px;
+    font-weight: 600;
+    color: hsl(75, 94%, 57%);
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+.information p.job{
+    color: hsl(0, 0%, 100%);
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.links{
+    width: 100%;
+}
+
+.links ul{
+    list-style: none;
+    width: 100%;
+}
+
+.links li.li-links{
+    margin-bottom: 16px;
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 8px;
+    transition: background-color 0.5s ease;
+}
+
+li.li-links:hover,
+li.li-links:active{
+    background-color: hsl(75, 94%, 57%);
+    cursor: pointer;
+
+} 
+
+
+a.link{
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    padding: 14px 20px;
+    transition: color 0.5s ease;
+}
+
+a.link:hover,
+a.link:active{
+    color: hsl(0, 0%, 8%);
+}
+
